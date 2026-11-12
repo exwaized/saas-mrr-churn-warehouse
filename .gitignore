@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dbt_project/target/
+dbt_project/logs/
+dbt_project/dbt_packages/
+local_test/warehouse.duckdb
+dbt_project/seeds/*.csv

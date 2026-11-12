@@ -1,0 +1,10 @@
+# Local dev/test profile — targets DuckDB (a file on disk, no server needed).
+# In production this points at Redshift/Snowflake/BigQuery instead; only
+# this file changes, no model SQL does (that's the point of dbt adapters).
+saas_mrr_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'warehouse.duckdb') }}"
+      threads: 4

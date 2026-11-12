@@ -1,0 +1,15 @@
+name: "saas_mrr_warehouse"
+version: "1.0.0"
+config-version: 2
+
+profile: "saas_mrr_warehouse"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  saas_mrr_warehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
